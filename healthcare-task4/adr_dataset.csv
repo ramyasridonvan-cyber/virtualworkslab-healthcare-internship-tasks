@@ -1,0 +1,16 @@
+Patient_ID,Age,Gender,Drug,Symptom,Reaction_Severity,Days_After_Medication
+P001,25,Female,Paracetamol,Nausea,Mild,1
+P002,40,Male,Metformin,Dizziness,Moderate,3
+P003,35,Female,Amlodipine,Headache,Mild,2
+P004,52,Male,Azithromycin,Rash,Severe,1
+P005,29,Female,Paracetamol,Vomiting,Moderate,2
+P006,61,Male,Glycomet,Dizziness,Moderate,4
+P007,45,Female,Metformin,Nausea,Mild,2
+P008,50,Male,Azithromycin,Rash,Severe,3
+P009,38,Female,Amlodipine,Fatigue,Mild,5
+P010,33,Male,Paracetamol,Nausea,Mild,1
+P011,47,Female,Metformin,Vomiting,Moderate,3
+P012,56,Male,Glycomet,Rash,Severe,2
+P013,30,Female,Azithromycin,Dizziness,Moderate,2
+P014,42,Male,Amlodipine,Headache,Mild,1
+P015,36,Female,Paracetamol,Nausea,Mild,2

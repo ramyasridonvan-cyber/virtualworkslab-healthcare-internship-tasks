@@ -1,0 +1,11 @@
+Medicine,Category,Type,Month,Units_Sold,Price
+Paracetamol,Pain Relief,Generic,January,120,10
+Paracetamol,Pain Relief,Generic,February,150,10
+Dolo 650,Pain Relief,Branded,January,100,15
+Dolo 650,Pain Relief,Branded,February,130,15
+Metformin,Diabetes,Generic,January,80,20
+Metformin,Diabetes,Generic,February,95,20
+Glycomet,Diabetes,Branded,January,60,25
+Glycomet,Diabetes,Branded,February,75,25
+Amlodipine,Blood Pressure,Generic,January,70,18
+Amlodipine,Blood Pressure,Generic,February,85,18
